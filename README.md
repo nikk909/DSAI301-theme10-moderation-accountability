@@ -12,12 +12,11 @@
 | Folder | Contents |
 | --- | --- |
 | `paper/` | Term paper (Word / PDF) |
-| `annex/` | Annex A (resource log, Word) and Annex B (AI declaration, Word + PDF — sign Date + Signature) |
+| `annex/` | Annex A (resource log, Word) and Annex B (AI declaration, signed PDF) |
 | `data/` | First-hand Moderation evaluation outputs |
 | `code/` | Scripts to reproduce TextAttack → Moderation (set `OPENAI_API_KEY`; no keys in repo) |
 
-Open `paper/Term_Paper.docx` first. Sign `annex/B_AI_use_statement.docx` (or the PDF) before upload.  
-Date line = date only; Signature line = signature only.  
+Open `paper/Term_Paper.docx` first. Annex B is already signed in `annex/B_AI_use_statement.pdf`.  
 (Annex B follows the course template only: declaration table + confirmation sentence + signature).
 
 **Length:** 10–15 pages of main text (references and annexes not counted).
