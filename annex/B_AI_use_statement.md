@@ -1,7 +1,7 @@
 # Annex B · AI declaration (course template)
 
-Aligned with *AI Use in Term Papers: Guidelines for Students* (see `course-docs/AI_Use_in_Term_Papers_Guidelines_for_Students.pdf`).  
-This annex is the required AI declaration + short narrative. Sign before submission.
+Aligned with the course PDF *AI Use in Term Papers: Guidelines for Students*.  
+This annex is the required AI declaration + short narrative. **Sign the Word file** `B_AI_use_statement.docx` (same folder) before submission.
 
 ## Declaration table
 
