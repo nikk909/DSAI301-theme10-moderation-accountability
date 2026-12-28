@@ -16,4 +16,7 @@
 | `data/` | First-hand Moderation evaluation outputs |
 | `code/` | Scripts to reproduce TextAttack → Moderation (set `OPENAI_API_KEY`; no keys in repo) |
 
-Open `paper/Term_Paper_English.docx` first. Sign `annex/B_AI_use_statement.docx` before upload.
+Open `paper/Term_Paper_English.docx` first. Sign `annex/B_AI_use_statement.docx` before upload  
+(Annex B follows the course template only: declaration table + confirmation sentence + signature).
+
+**Length:** 10–15 pages of main text (references and annexes not counted).
