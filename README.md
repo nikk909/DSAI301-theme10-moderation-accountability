@@ -10,7 +10,7 @@ This folder is the **clean package** to upload to GitHub and/or zip for the inst
 
 **Repository:** https://github.com/nikk909/DSAI301-theme10-moderation-accountability  
 
-(Private by default. Invite the instructor / course team as collaborator, or switch visibility if they ask.)
+(Public repository.)
 
 ## Official deadline & AI rules
 
