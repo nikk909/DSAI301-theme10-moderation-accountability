@@ -17,10 +17,12 @@ Source brief: term paper guidelines / in-class summary.
 | First-hand evidence | OK | `data/` 600 texts, 82 misses, 21 escapes |
 | Annex A resource log | OK | `A_resource_log.md` (12+ sources) |
 | Original evidence in annex | OK | `data/` |
-| ~500-word AI use / prompt trim | OK | `B_AI_use_statement.md` |
+| AI declaration (official template table + sign) | OK draft / **sign** | `B_AI_use_statement.md` + `course-docs/AI_Use_…pdf` |
 | APA-style references | OK | In paper; add retrieval dates on export if asked |
 | No `sexual/minors` construction | OK | Stated in paper + method notes |
 | No classroom meta in manuscript | OK | Stripped |
+| Deadline 2027-01-06 17:00 CET | Pending upload | Teams reminder in `course-docs/` |
+| Not entirely AI-generated | OK | Own 600-text experiment |
 
 ## Still your steps before sending
 

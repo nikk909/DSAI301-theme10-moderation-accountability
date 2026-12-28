@@ -1,13 +1,33 @@
-# Annex B · Prompt / AI use statement (~500 words)
+# Annex B · AI declaration (course template)
 
-For this DSAI-301 Theme 10 term paper I used AI tools as drafting and editing aids, not as a substitute for first-hand research. The primary evidence is a local experiment I ran myself: English seed sentences for twelve OpenAI Moderation categories (excluding `sexual/minors`), near-synonym variants produced with TextAttack’s EmbeddingAugmenter, and scoring with the live `omni-moderation-latest` API. Raw outputs, the per-category summary, the list of 82 misses (`flagged=False`), and escape examples are in the data folder of this package. Those numbers (600 texts, 82 misses, 21 escapes, and the category hit rates) come from that run, not from an AI narrative.
+Aligned with *AI Use in Term Papers: Guidelines for Students* (see `course-docs/AI_Use_in_Term_Papers_Guidelines_for_Students.pdf`).  
+This annex is the required AI declaration + short narrative. Sign before submission.
 
-AI assistance covered structure, wording, and cross-checking against course expectations. I used Cursor-based coding agents to help write and debug the Python evaluation script, organise notes, and turn a Chinese working draft into a clean English manuscript. I also used language models to propose clearer section titles, shorten repetitive sentences, and check that legal claims stayed tied to Article 15, the Cyber Resilience Act framing, NIST AI RMF language, and OpenAI’s own documentation. Separately, I used NotebookLM as a reading aid over my own notes and tables; I treated its summaries as provisional and verified claims against the JSON log and summary markdown before keeping them.
+## Declaration table
 
-What I kept: the case choice (OpenAI Moderation API rather than ChatGPT chat); the shared-accountability thesis (developer harden / disclose; deployer thresholds, review, logs, fail-safes); the measured failure modes (misses, uneven category coverage, morphology escapes such as Buy→Buying); and the cautious legal posture that Article 15 applies as a normative yardstick under high-risk classification or voluntary alignment, without claiming that Moderation automatically completes CE conformity or fully falls under the CRA as a “product.”
+| Chapter / stage | AI tool + version | What I used it for | How I checked and adapted the result |
+| --- | --- | --- | --- |
+| Topic / case choice | Cursor agents (Composer / chat models, late Dec 2026) | Brainstorming which deployed system fits Theme 10 | Chose OpenAI Moderation API myself; rejected ChatGPT-chat-only framing |
+| Method design | Cursor agents | Explaining TextAttack EmbeddingAugmenter; sketching evaluation script structure | I ran the pipeline locally; kept only the 12×50 design I approved; excluded `sexual/minors` on ethics/policy |
+| Code | Cursor agents + assisted edits | Python script for generate → Moderation API → JSON/MD export | I executed runs myself; verified counts in `data/02_moderation_results.json`; can explain every step |
+| Structure / clarity | Cursor agents; NotebookLM on *my own* notes/tables | Feedback on section order and clarity | Kept my accountability map and legal premises; removed classroom-meta wording |
+| Language | Cursor agents | English polishing / Chinese working draft → English manuscript wording | Every claim checked against my experiment files and original legal/docs sources; rejected stronger claims than evidence |
+| Legal mapping | Cursor agents | Locating Art. 15 / CRA / NIST wording to cite | Opened Official Journal / NIST / OpenAI docs myself before citing; CRA product-form claim left as TBD |
 
-What I rejected or revised: drafts that blamed OpenAI alone; wording that treated unequal category hit rates as proof of “lifecycle consistency” under Article 15(1); leaps that assumed the CRA already binds a cloud moderation API as a manufactured product; and manuscript lines that referred to classroom handouts or assignment checklists. I also cut shallow contrast templates and excess dashes after a human review pass on style.
+I confirm that I have written this term paper independently. All AI use is fully listed above. I take full responsibility for the content, including any parts developed with AI support.
 
-Verification steps: every headline statistic was re-checked against `02_moderation_results.json` and `01_summary_per_category.md`; legal quotes were matched to the Official Journal texts of Regulations (EU) 2024/1689 and 2024/2847; Moderation field meanings were checked against OpenAI’s public Moderation guide and usage policies. Where the model suggested a stronger claim than the evidence supported (for example, an industry-wide failure rate), I replaced it with existence evidence and accountability division.
+Name: Yue Ma  
+Date: _______________  
+Signature: _______________
 
-In short, AI helped me write and organise faster. The research object, the API calls, the dataset, and the accountability conclusions remain my work and remain reproducible from the files in this repository.
+---
+
+## Short narrative (support for the table)
+
+I used AI tools to support drafting, coding and organisation. They did **not** replace first-hand research. The primary evidence is a local experiment I ran: English seeds for twelve OpenAI Moderation categories (excluding `sexual/minors`), near-synonym variants via TextAttack’s EmbeddingAugmenter, and scoring with `omni-moderation-latest`. The numbers in the paper (600 texts, 82 misses, 21 escapes, per-category rates) come from that run and the files in `data/`, not from an AI narrative.
+
+I rejected AI suggestions that blamed OpenAI alone, that treated unequal category hit rates as proof of Article 15(1) “lifecycle consistency,” or that assumed the CRA already fully binds a cloud moderation API as a manufactured product. Headline statistics were re-checked against the JSON log; legal references were opened in the original before citation.
+
+Prompts and chat logs are retained until the grade is final and can be submitted if the lecturer asks.
+
+**Not done (would be misconduct under the guidelines):** pasting AI text as my own without disclosure; letting AI invent data/results; citing AI-fabricated references without checking.

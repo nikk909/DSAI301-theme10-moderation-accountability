@@ -12,6 +12,13 @@ This folder is the **clean package** to upload to GitHub and/or zip for the inst
 
 (Private by default. Invite the instructor / course team as collaborator, or switch visibility if they ask.)
 
+## Official deadline & AI rules
+
+- **Deadline:** 6 January 2027, 17:00 CET (no late submissions).  
+- Course PDFs: `annex/course-docs/` (Topics & Brief + AI Use guidelines).  
+- Compliance self-check: `annex/COMPLIANCE_CHECK.md`  
+- Sign `annex/B_AI_use_statement.md` before upload.
+
 ## Contents
 
 ```
